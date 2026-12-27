@@ -2,24 +2,60 @@
   border-top: 1px solid #eaeaea;
   background-color: #2d2d2d;
   width: 100%;
-
-  &>h3 {
-      color: #eaeaea;
-  }
-}
-
-.collapseContainer button {
-  background-color: transparent;
 }
 
 .collapseTitle {
+  margin: 0;
+  color: #eaeaea;
+}
+
+.collapseTitle button {
   display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  width: 100%;
+  padding: 1rem 0;
+  border: none;
+  background: none;
+  color: inherit;
+  font: inherit;
   text-align: left;
-  
-  &>button {
-    padding: 0;
-    border: none;
-    background: none;
-    margin-left: 0.5rem;
+  cursor: pointer;
+}
+
+.chevron {
+  transition: transform 0.3s ease;
+}
+
+.chevronOpen {
+  transform: rotate(180deg);
+}
+
+/* Animating the grid row between 0fr and 1fr transitions to the content's natural height without measuring it in JS.
+   visibility keeps collapsed content out of the tab order and away from screen readers. */
+.collapseContent {
+  display: grid;
+  grid-template-rows: 0fr;
+  visibility: hidden;
+  opacity: 0;
+  transition: grid-template-rows 0.3s ease, opacity 0.3s ease, visibility 0.3s;
+}
+
+.collapseContentOpen {
+  grid-template-rows: 1fr;
+  visibility: visible;
+  opacity: 1;
+}
+
+.collapseInner {
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .chevron,
+  .collapseContent {
+    transition: none;
   }
 }

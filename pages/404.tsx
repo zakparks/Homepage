@@ -16,7 +16,7 @@ export default function Custom404() {
           <hr className={styles.hr} />
 
           <p className={styles.description}>You broke it</p>
-          <Image src="images/this-is-fine.gif" alt="this-is-fine.gif" width={150} height={150} />
+          <Image src="/images/this-is-fine.gif" alt="this-is-fine.gif" width={150} height={150} />
         </div>
       </main>
     </div>

@@ -1,29 +1,24 @@
-.iconWrapper {
-  position: relative;
-  width: 20px;
-  height: 20px;
+.iconLink {
   display: inline-block;
+  line-height: 0;
 }
 
-.iconWrapper img {
-  position: absolute;
-  top: 0;
-  left: 0;
+.paint {
+  fill: var(--idle);
+  transition: fill 0.3s ease;
+}
+
+.fadeIn {
+  opacity: 0;
   transition: opacity 0.3s ease;
 }
 
-.default {
-  opacity: 1;
+.iconLink:hover .paint,
+.iconLink:focus-visible .paint {
+  fill: var(--active);
 }
 
-.hover {
-  opacity: 0;
-}
-
-.iconWrapper:hover .default {
-  opacity: 0;
-}
-
-.iconWrapper:hover .hover {
+.iconLink:hover .fadeIn,
+.iconLink:focus-visible .fadeIn {
   opacity: 1;
 }

@@ -56,20 +56,14 @@
   margin-right: auto;
 }
 
-.navbarLeft a,
-.navbarRight a {
-  display: flex;
-  align-items: center;
-  color: #eaeaea;
-  text-decoration: none;
-  padding: 0.5rem 0.75rem;
-  transition: background-color 0.2s ease;
-  white-space: nowrap;
+.navbarDivider {
+  width: 1px;
+  height: 1.5rem;
+  background-color: #eaeaea;
 }
 
-.navbarLeft a:hover,
-.navbarRight a:hover {
-  background-color: #1e1e1e;
+.navbarLabel {
+  white-space: nowrap;
 }
 
 .footer {
@@ -145,75 +139,17 @@
   margin-bottom: 0rem;
 }
 
-/* Card hover colors */
-.card1:hover,
-.card1:focus,
-.card1:focus-visible,
-.card1:active {
-  border-color: #d7ac57;
+/* --accent is set per card from data/jobs.json */
+.jobDesc:hover,
+.jobDesc:focus,
+.jobDesc:active {
+  border-color: var(--accent);
 }
 
-.card1:hover > h1,
-.card1:focus > h1,
-.card1:focus-visible > h1,
-.card1:active > h1 {
-  color: #d7ac57;
-}
-
-.card2:hover,
-.card2:focus,
-.card2:focus-visible,
-.card2:active {
-  border-color: #9cdcfe;
-}
-
-.card2:hover > h1,
-.card2:focus > h1,
-.card2:focus-visible > h1,
-.card2:active > h1 {
-  color: #9cdcfe;
-}
-
-.card3:hover,
-.card3:focus,
-.card3:focus-visible > h1,
-.card3:active {
-  border-color: #ce9178;
-}
-
-.card3:hover > h1,
-.card3:focus > h1,
-.card3:focus-visible > h1,
-.card3:active > h1 {
-  color: #ce9178;
-}
-
-.card4:hover,
-.card4:focus,
-.card4:focus-visible,
-.card4:active {
-  border-color: #b5cea8;
-}
-
-.card4:hover > h1,
-.card4:focus > h1,
-.card4:focus-visible > h1,
-.card4:active > h1 {
-  color: #b5cea8;
-}
-
-.card5:hover,
-.card5:focus,
-.card5:focus-visible,
-.card5:active {
-  border-color: #c586c0;
-}
-
-.card5:hover > h1,
-.card5:focus > h1,
-.card5:focus-visible > h1,
-.card5:active > h1 {
-  color: #c586c0;
+.jobDesc:hover > h1,
+.jobDesc:focus > h1,
+.jobDesc:active > h1 {
+  color: var(--accent);
 }
 
 /* Bullet timeline layout */
@@ -266,7 +202,6 @@
   color: #aaa;
 }
 
-/* Download section */
 .headerRow {
   display: flex;
   justify-content: space-between;
@@ -274,37 +209,6 @@
   gap: 1rem;
   flex-wrap: wrap;
   color: #eaeaea;
-}
-
-.downloadButton {
-  font-weight: bold;
-  display: flex;
-  align-items: center;
-  border: 1px solid #eaeaea;
-  border-radius: 0.75rem;
-  background-color: #2d2d2d;
-  box-shadow: none;
-  width: auto;
-  padding: 0.5rem 0.75rem;
-  transform: translateY(-0.75rem);
-}
-
-.downloadButton > :last-child {
-  margin-right: 0.75rem;
-}
-
-.downloadText {
-  font-size: 1.2rem;
-  color: #eaeaea;
-  padding-left: 0.75rem;
-  padding-right: 0.5rem;
-}
-
-.iconDivider {
-  width: 1px;
-  height: 3rem;
-  background-color: #eaeaea;
-  margin: 0 0.5rem;
 }
 
 /* Responsive */
@@ -317,11 +221,6 @@
   .intro {
     margin-left: 2rem;
     margin-right: 2rem;
-  }
-
-  .downloadButton {
-    margin-left: auto;
-    margin-right: auto;
   }
 }
 
@@ -346,11 +245,17 @@
     margin-right: 2rem;
   }
 
+  .navbar {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    padding: 0.75rem;
+  }
+
   .navbarSection {
-    padding-left: 1rem;
-    padding-right: 1rem;
+    gap: 0.5rem;
     margin-left: 0;
     margin-right: 0;
+    white-space: nowrap;
   }
 }
 

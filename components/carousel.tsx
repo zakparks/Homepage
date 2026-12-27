@@ -1,6 +1,6 @@
 import { useState, useEffect, useRef } from "react";
 import Image from "next/image";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion, AnimatePresence, useInView } from "framer-motion";
 import styles from "../styles/carousel.module.css";
 import ImageData from "../models/ImageData";
 
@@ -11,35 +11,22 @@ interface IProps {
 
 const Carousel: React.FC<IProps> = ({ images, interval = 4000 }) => {
   const [index, setIndex] = useState(0);
-  const intervalRef = useRef<NodeJS.Timeout | null>(null);
+  const wrapperRef = useRef<HTMLDivElement>(null);
+  // Only advance while visible, so photos aren't downloaded inside a collapsed section or off screen
+  const isVisible = useInView(wrapperRef, { amount: 0.2 });
 
-  const startInterval = () => {
-    // Clear any existing interval first
-    if (intervalRef.current) clearInterval(intervalRef.current);
-    intervalRef.current = setInterval(() => {
-      setIndex((prev) => (prev + 1) % images.length);
-    }, interval);
-  };
-
+  // Depending on index restarts the timer after every change, including the prev/next buttons
   useEffect(() => {
-    startInterval();
-    return () => {
-      if (intervalRef.current) clearInterval(intervalRef.current);
-    };
-  }, [images.length, interval]);
+    if (!isVisible) return;
+    const id = setTimeout(() => setIndex((prev) => (prev + 1) % images.length), interval);
+    return () => clearTimeout(id);
+  }, [index, isVisible, images.length, interval]);
 
-  const handlePrev = () => {
-    setIndex((prev) => (prev - 1 + images.length) % images.length);
-    startInterval(); // Reset timer
-  };
-
-  const handleNext = () => {
-    setIndex((prev) => (prev + 1) % images.length);
-    startInterval(); // Reset timer
-  };
+  const handlePrev = () => setIndex((prev) => (prev - 1 + images.length) % images.length);
+  const handleNext = () => setIndex((prev) => (prev + 1) % images.length);
 
   return (
-    <div className={styles.carouselWrapper}>
+    <div className={styles.carouselWrapper} ref={wrapperRef}>
       <div className={styles.carouselBox}>
         <AnimatePresence mode="wait">
           <motion.div

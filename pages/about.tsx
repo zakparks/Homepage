@@ -17,12 +17,12 @@ const About: NextPage = () => {
     {
       src: "/images/photography/eclipse.jpg",
       title: "Total Solar Eclipse",
-      alt: "Diagnonal Composite shot of the 2024 Total Solar Eclipse",
+      alt: "Diagonal Composite shot of the 2024 Total Solar Eclipse",
     },
     {
       src: "/images/photography/venice.jpg",
       title: "Venice, Italy",
-      alt: "Gondalier in Venice, Italy",
+      alt: "Gondolier in Venice, Italy",
     },
     {
       src: "/images/photography/amalfi.jpg",
@@ -63,7 +63,7 @@ const About: NextPage = () => {
             
             <Collapsible title="About">
               <p>
-                In 2021, my wife turned her hobby of baking cakes and cupcakes into a proper licenced business, and it
+                In 2021, my wife turned her hobby of baking cakes and cupcakes into a proper licensed business, and it
                 rapidly took off. We certified our home kitchen to start out, and within 6 months she had left her day job
                 to open a brick and mortar store in the heart of our hometown. I helped then with carpentry and building out the
                 space, and currently work there for events, weekends, and other things here and there. 
@@ -72,28 +72,25 @@ const About: NextPage = () => {
                 Check us out at <a href="https://www.canonsburgcakecompany.com" target="_blank" rel="noopener noreferrer">canonsburgcakecompany.com</a>. &nbsp;
                 <IconLink
                   href="https://www.facebook.com/CanonsburgCakeCompany"
-                  alt="Facebook"
-                  defaultSrc="/images/fb.png"
-                  hoverSrc="/images/fb_color.png"
+                  label="Facebook"
+                  icon="facebook"
                 /> &nbsp;
                 <IconLink
                   href="https://www.instagram.com/canonsburgcakecompany/"
-                  alt="Instagram"
-                  defaultSrc="/images/insta.png"
-                  hoverSrc="/images/insta_color.png"
+                  label="Instagram"
+                  icon="instagram"
                 /> &nbsp;
                 <IconLink
                   href="https://www.tiktok.com/@canonsburgcakecompany/"
-                  alt="TikTok"
-                  defaultSrc="/images/tiktok.png"
-                  hoverSrc="/images/tiktok_color.png"
+                  label="TikTok"
+                  icon="tiktok"
                 />
               </p>
             </Collapsible>
           </div>
 
           {/* Hobbies */}
-          <div className={`${styles.mainCard} ${styles.card2}`} tabIndex={1}>
+          <div className={`${styles.mainCard} ${styles.card2}`} tabIndex={0}>
             <h1>Hobbies and Interests</h1>
             
             <Collapsible title="Music and Arranging">
@@ -115,16 +112,16 @@ const About: NextPage = () => {
           </div>
 
           {/* Accolades */}
-          <div className={`${styles.mainCard} ${styles.card3}`} tabIndex={2}>
+          <div className={`${styles.mainCard} ${styles.card3}`} tabIndex={0}>
             <h1>Accolades</h1>
             <h2>Boy Scouts of America: Eagle Scout</h2>
             <p className={styles.date}>(1998 - Apr 2009)</p>
             <br />
             <Collapsible title="Eagle Scout Project">
             <p>
-              Down the road from my childhood home was a park and pavillion owned by Lion&apos;s Club International that my
+              Down the road from my childhood home was a park and pavilion owned by Lion&apos;s Club International that my
               family and I would often walk down to. For my project, I did renovations on the park including building new
-              horeshoe pits, painting the pavillion, building an access ramp to a trail, and rebuilding their fence.
+              horseshoe pits, painting the pavilion, building an access ramp to a trail, and rebuilding their fence.
             </p>
             </Collapsible>
           </div>

@@ -1,31 +1,22 @@
 import styles from "../styles/IconLink.module.css";
+import icons, { IconName } from "./icons";
 
 interface IconLinkProps {
   href: string;
-  alt: string;
-  defaultSrc: string;
-  hoverSrc: string;
+  label: string;
+  icon: IconName;
   size?: number;
 }
 
-const IconLink: React.FC<IconLinkProps> = ({ href, alt, defaultSrc, hoverSrc, size = 20 }) => {
+const IconLink: React.FC<IconLinkProps> = ({ href, label, icon, size = 20 }) => {
+  const Icon = icons[icon];
+
   return (
-      <a href={href} target="_blank" rel="noopener noreferrer" className={styles.iconWrapper}>
-        <img
-          src={defaultSrc}
-          alt={alt}
-          className={styles.default}
-          width={size}
-          height={size}
-        />
-        <img
-          src={hoverSrc}
-          alt={alt}
-          className={styles.hover}
-          width={size}
-          height={size}
-        />
-      </a>
+    <a href={href} target="_blank" rel="noopener noreferrer" aria-label={label} className={styles.iconLink}>
+      <svg viewBox="0 0 24 24" width={size} height={size} aria-hidden="true">
+        <Icon />
+      </svg>
+    </a>
   );
 };
 
