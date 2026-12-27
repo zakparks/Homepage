@@ -11,6 +11,7 @@
     ],
     "tasks": [
       "Build and maintain .NET services that send patient, prescription, and insurance data to drug manufacturers.",
+      "Co-led the migration of existing separate integrations into a unified platform for integrations and APIs.",
       "Design and build APIs that let manufacturers send data back to our internal systems.",
       "Migrate a legacy Azure Functions API to a new .NET service running in Kubernetes.",
       "Add new pages and features to an internal Angular/.NET dashboard for tracking integration activity.",
