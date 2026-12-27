@@ -41,7 +41,7 @@
     "accent": "#d7ac57",
     "roles": [
       {
-        "title": "Senior Software Developer",
+        "title": "Senior Software Engineer",
         "start": "May 2022",
         "end": "Nov 2025"
       }
@@ -55,7 +55,7 @@
     ],
     "details": [
       "At Talogy, my team was responsible for maintaining and modernizing a Legacy ASP + ASP.NET MVC website. The first phase of this was to migrate the codebase's source control from TFS to Github, the application's hosting into Azure, implementing Redgate Flyway for database migrations, replace the build/deploy process with Azure Pipelines, and more. This was an involved coordinated effort between our team, the devops team, and the database admin team over the course of a few months to get it fully operational.",
-      "Once that was done, my team focused on improving reliability of the site. Now that it was in Azure and we had Application Insights to better analyze logging, I spent time to clean up the code focusing on fixing non-impactful exceptions, rewriting code for maintainability, and updating various components, dependencies, and packages to the most modern version possible. In doing so I was able to reduce the solution from thousands of warnings and messages to about 40 (most of which remain due to packages we can't update), and removed dozens of exceptions and errors that were clogging App Insights.",
+      "Once that was done, my team focused on improving reliability of the site. Now that it was in Azure and we had Application Insights to better analyze logging, I spent time to clean up the code focusing on fixing non-impactful exceptions, rewriting code for maintainability, and updating various components, dependencies, and packages to the most modern version possible. In doing so I removed more than 300 build warnings, along with dozens of exceptions and errors that were clogging App Insights.",
       "The last phase of this was a brand new rewrite of the website. We met with the UX team to collaboratively design new versions of each page and feature in the legacy application that would balance existing functionality with modern UX design. The UX team would develop nearly complete Angular + TS frontend components, and I would write TS services and a C# backend API to get data from the existing database using Linq and Entity Framework to use in the frontend (while also modifying the angular components when needed)."
     ],
     "tools": [
