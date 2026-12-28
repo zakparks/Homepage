@@ -19,7 +19,11 @@ class MyDocument extends Document {
             property="og:description"
             content="Portfolio, resume, and information for Zachary Parks, a Pittsburgh, PA based developer."
           />
-          <meta property="og:image" content="https://zakparks.dev/images/me.png" />
+          <meta property="og:image" content="https://zakparks.dev/images/og.png" />
+          <meta property="og:image:width" content="1200" />
+          <meta property="og:image:height" content="630" />
+          <meta property="og:image:alt" content="Zachary Parks, Full-Stack Developer" />
+          <meta name="twitter:card" content="summary_large_image" />
           <meta property="og:url" content="https://zakparks.dev" />
           <meta property="og:type" content="website" />
         </Head>

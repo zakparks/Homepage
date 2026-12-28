@@ -44,8 +44,8 @@ const About: NextPage = () => {
   return (
     <div className={homeStyles.container}>
       <Head>
-        <title>Zachary Parks</title>
-        <meta name="description" content="Resume" />
+        <title>About Me - Zachary Parks</title>
+        <meta name="description" content="About Zachary Parks: Canonsburg Cake Company, music arranging, travel photography, and more." />
       </Head>
       <main className={homeStyles.main}>
         <div className={homeStyles.intro}>
