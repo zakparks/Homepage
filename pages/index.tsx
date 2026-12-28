@@ -12,7 +12,7 @@ const Home: NextPage = () => {
     <div className={styles.container}>
       <Head>
         <title>Zachary Parks</title>
-        <meta name="description" content="Resume" />
+        <meta name="description" content="Portfolio, resume, and information for Zachary Parks, a Pittsburgh, PA based developer." />
       </Head>
       <main className={styles.main}>
         <div className={styles.intro}>
